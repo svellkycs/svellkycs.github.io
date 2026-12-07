@@ -94,7 +94,8 @@ main,nav,footer{position:relative;z-index:1}
 .cta:hover{transform:translateY(-2px)}
 .cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hpic{transform:rotate(1.8deg);will-change:transform}
-.hpic .note{position:absolute;left:4%;bottom:-40px;transform:rotate(-3deg)}
+.hpic .note{position:absolute;left:30%;bottom:-42px;transform:rotate(-3deg);white-space:nowrap}
+@media(max-width:600px){.hpic .note{left:22%;font-size:18px}}
 .scroll-hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font:700 13px 'Courier Prime',monospace;color:var(--soft);display:flex;flex-direction:column;align-items:center;gap:6px;opacity:.8}
 .scroll-hint i{width:2px;height:28px;background:linear-gradient(var(--soft),transparent);animation:hint 1.8s infinite}
 @keyframes hint{0%{transform:scaleY(.2);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(.2);transform-origin:bottom}}
@@ -109,7 +110,7 @@ main,nav,footer{position:relative;z-index:1}
 <p class="lead" style="margin:0 0 26px">Una campaña sobre la herencia digital: qué pasa con tus fotos, mensajes, juegos y cuentas cuando ya no estés, y qué puedes hacer hoy.</p>
 <a class="cta" href="#video">▶ Ver el video · 5 min</a>
 </div>
-<figure class="photo hpic" id="hpic"><span class="tape"></span><img src="img/still_encino.jpg" alt="Una ardilla, de espaldas en la rama de un encino, mira una galaxia hecha de sus recuerdos." width="1280" height="720"><figcaption>si empiezas a contar, no terminas</figcaption><span class="note">← ella guarda todo en su celular</span></figure>
+<figure class="photo hpic" id="hpic"><span class="tape"></span><img src="img/still_encino.jpg" alt="Una ardilla, de espaldas en la rama de un encino, mira una galaxia hecha de sus recuerdos." width="1280" height="720"><figcaption>si empiezas a contar, no terminas</figcaption><span class="note">↑ ella guarda todo en su celular</span></figure>
 </div><div class="scroll-hint" aria-hidden="true">baja<i></i></div></header>
 
 <style>
@@ -192,7 +193,7 @@ main,nav,footer{position:relative;z-index:1}
 <p class="lead rv d1">No hay una regla clara para heredar lo digital.</p>
 <p class="rv d2">Cada plataforma decide por su cuenta: algunas te dejan nombrar a un contacto de legado y otras le niegan el acceso incluso a tu familia. En el Congreso de la Ciudad de México ya hay dos iniciativas sobre herencia digital, pero mientras se decide, lo que pasa con tus recuerdos lo deciden unos términos y condiciones.</p>
 <span class="strip rv d3">Lo que pasa con tus recuerdos no lo decide la ley.</span></div>
-<figure class="photo rv d2" style="transform:rotate(-1.6deg)"><span class="tape"></span><img src="img/p_tc_v3.jpg" alt="Árboles de nube con candados: cada plataforma con sus propios términos y condiciones." width="1280" height="720" loading="lazy"><figcaption>cada nube, sus reglas</figcaption></figure>
+<figure class="photo rv d2" style="transform:rotate(-1.6deg)"><span class="tape"></span><img src="img/ba_tc_v3.jpg" alt="Árboles de nube con candados: cada plataforma con sus propios términos y condiciones." width="1280" height="720" loading="lazy"><figcaption>cada nube, sus reglas</figcaption></figure>
 </div></section>
 
 <style>
@@ -338,11 +339,11 @@ main,nav,footer{position:relative;z-index:1}
 
 <div class="chap"><div class="ctext rv"><div class="kick">4 · Replantear</div><h3>Ninguna escena quedó a la primera</h3>
 <p>El debate de la escena 8 se explicaba con íconos sueltos. Lo replanteé como dos mundos que el público ya conocía: la torre de la empresa contra la rama de la familia. Arrastra para comparar.</p></div>
-<div class="ba rv d1" style="--p:50%"><img src="img/p_e8_v1.jpg" alt="Primera versión de la escena 8." loading="lazy"><img class="top" src="img/p_e8_v3.jpg" alt="Versión final de la escena 8." loading="lazy"><span class="hd"></span><span class="lb l1">antes</span><span class="lb l2">después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de la escena 8"></div></div>
+<div class="ba rv d1" style="--p:50%"><img src="img/ba_e8_v1.jpg" alt="Primera versión de la escena 8." loading="lazy"><img class="top" src="img/ba_e8_v3.jpg" alt="Versión final de la escena 8." loading="lazy"><span class="hd"></span><span class="lb l1">antes</span><span class="lb l2">después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de la escena 8"></div></div>
 
 <div class="chap"><div class="ctext rv"><div class="kick">5 · Más claro</div><h3>Que se entienda de un vistazo</h3>
 <p>Al principio las plataformas se veían pequeñas y lejanas, y no quedaba claro qué las hacía distintas. Ahora la cámara se acerca: cada árbol tiene su candado y sus términos y condiciones colgando, y se entiende sin explicarlo que cada plataforma pone sus propias reglas.</p></div>
-<div class="ba rv d1" style="--p:50%"><img src="img/p_tc_v1.jpg" alt="Primera versión de las plataformas." loading="lazy"><img class="top" src="img/p_tc_v3.jpg" alt="Versión final de las plataformas." loading="lazy"><span class="hd"></span><span class="lb l1">antes</span><span class="lb l2">después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de la escena de plataformas"></div></div>
+<div class="ba rv d1" style="--p:50%"><img src="img/ba_tc_v1.jpg" alt="Primera versión de las plataformas." loading="lazy"><img class="top" src="img/ba_tc_v3.jpg" alt="Versión final de las plataformas." loading="lazy"><span class="hd"></span><span class="lb l1">antes</span><span class="lb l2">después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de la escena de plataformas"></div></div>
 
 <div class="chap"><div class="ctext rv"><div class="kick">6 · El cartel</div><h3>Tres versiones hasta encontrarlo</h3>
 <p>Un collage de papel recortado que se rehízo hasta que el árbol tuvo sentido: primero ganó hojas y después orden, con la copa en racimos que cuelgan de cada rama. Desliza para ver cómo cambió.</p></div>
