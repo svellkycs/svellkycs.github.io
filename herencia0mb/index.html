@@ -598,7 +598,7 @@ $$('.vote').forEach(v => { const bs = [...v.children], sm = v.nextElementSibling
   bs.forEach((b, i) => b.addEventListener('click', () => { bs.forEach(x => x.setAttribute('aria-pressed', x === b)); sm.textContent = NOTE[q][i] })) });
 
 /* las tarjetas: se voltean */
-const CAP = ['esa foto que no quieres perder', 'la canción de ese mes', 'el juego de aquel verano', 'si empiezas a contar, no terminas', 'el álbum del abuelo', 'las cartas de la abuela', 'el disco que todavía suena', 'lo tuyo todavía está aquí'];
+const CAP = ['que vean lo felices que fuimos', 'que alguien más se la sepa', 'que mi partida no se borre', 'que alguien encuentre mi universo', 'las fotos que yo sí imprimí', 'las cartas que nunca tiré', 'el disco que nunca dejé de oír', '¿y tú, qué vas a dejar?'];
 const deck = $('#deck');
 deck.innerHTML = CAP.map((c, i) => `<div class="cw"><button type="button" class="card" id="tarjeta-${i + 1}" aria-label="Tarjeta ${i + 1}: ${c}. Toca para voltear."><span class="f"><img class="fade" src="img/funda_${i + 1}.jpg" alt="" width="480" height="720"></span><span class="b"><img src="img/funda_vuelta.jpg" alt="" width="480" height="720"></span></button></div>`).join('');
 $$('.card').forEach(c => c.addEventListener('click', () => c.classList.toggle('flip')));
